@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام الاختبارات التفاعلي | إضافة وحل الأسئلة</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* [الجزء 2: التنسيق الجمالي - UI Design] */
+        :root {
+            --primary: #6366f1;
+            --success: #22c55e;
+            --danger: #ef4444;
+            --bg: #f8fafc;
+            --card: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .quiz-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--primary);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+        }
+
+        .timer-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .question-card {
+            background: var(--card);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e2e8f0;
+        }
+
+        .option {
+            display: block;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #f1f5f9;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .option:hover {
+            border-color: var(--primary);
+            background: #f5f3ff;
+        }
+
+        /* نظام الإضافة (للمشترين مستقبلاً) */
+        .admin-add-section {
+            background: #f1f5f9;
+            border: 2px dashed #cbd5e1;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 50px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            margin-top: 5px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-submit { background: var(--success); color: white; }
+        .btn-add { background: var(--primary); color: white; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <header class="header-box">
+            <div>
+                <h2 style="margin:0;">اختبار الوحدة الثانية</h2>
+                <p style="margin:5px 0 0 0; opacity: 0.8;">موضوع الدرس: أساسيات البرمجة الكائنية</p>
+            </div>
+            <div class="timer-box">
+                <i class="far fa-clock"></i> <span id="time">09:59</span>
+            </div>
+        </header>
+
+        <div id="quiz-area">
+            <div class="question-card">
+                <h3 style="margin-top:0;">1. ما هي الكلمة المحجوزة لتعريف صنف (Class) في لغة جافا سكريبت؟</h3>
+                <div class="options-group">
+                    <label class="option">
+                        <input type="radio" name="q1" value="a"> define
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="b"> function
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="c"> class
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="d"> object
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <h3 style="margin-top:0;">2. أي من الخيارات التالية يستخدم لتخزين قيم ثابتة لا تتغير؟</h3>
+                <div class="options-group">
+                    <label class="option">
+                        <input type="radio" name="q2" value="a"> let
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="b"> var
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="c"> const
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="d"> static
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 30px 0;">
+            <button class="btn btn-submit" style="font-size: 1.2rem;">إنهاء الاختبار وإظهار النتيجة</button>
+        </div>
+
+        <div class="admin-add-section">
+            <h3 style="margin-top:0;"><i class="fas fa-plus-circle"></i> لوحة تحكم الإدارة: إضافة سؤال جديد</h3>
+            <p style="font-size: 0.9rem; color: #64748b;">هذا القسم مخصص للمشتري لإضافة محتوى الاختبار ديناميكياً.</p>
+            
+            <div class="input-group">
+                <label>نص السؤال:</label>
+                <textarea rows="3" placeholder="اكتب السؤال هنا..."></textarea>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div class="input-group">
+                    <label>الخيار الأول (A):</label>
+                    <input type="text" placeholder="الإجابة الأولى">
+                </div>
+                <div class="input-group">
+                    <label>الخيار الثاني (B):</label>
+                    <input type="text" placeholder="الإجابة الثانية">
+                </div>
+                <div class="input-group">
+                    <label>الخيار الثالث (C):</label>
+                    <input type="text" placeholder="الإجابة الثالثة">
+                </div>
+                <div class="input-group">
+                    <label>الخيار الرابع (D):</label>
+                    <input type="text" placeholder="الإجابة الرابعة">
+                </div>
+            </div>
+
+            <div class="input-group" style="margin-top:15px;">
+                <label>حدد الإجابة الصحيحة:</label>
+                <select>
+                    <option value="a">الخيار الأول (A)</option>
+                    <option value="b">الخيار الثاني (B)</option>
+                    <option value="c">الخيار الثالث (C)</option>
+                    <option value="d">الخيار الرابع (D)</option>
+                </select>
+            </div>
+
+            <button class="btn btn-add">إضافة السؤال للاختبار</button>
+        </div>
+    </div>
+
+    <script>
+        // نظام التوقيت التلقائي
+        let seconds = 600;
+        const timerElement = document.getElementById('time');
+        
+        const countdown = setInterval(() => {
+            seconds--;
+            let mins = Math.floor(seconds / 60);
+            let secs = seconds % 60;
+            timerElement.innerHTML = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+            if(seconds <= 0) clearInterval(countdown);
+        }, 1000);
+
+        console.log("Quiz System Loaded - Admin section ready for dynamic inputs.");
+    </script>
+</body>
+</html>

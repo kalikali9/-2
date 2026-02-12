@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="منصة تعليمية متطورة لبيع الكورسات والدروس التفاعلية للطلاب">
+    <meta name="keywords" content="تعليم، برمجة، لغات، دورات تدريبية، مدرسة إلكترونية">
+    <meta name="author" content="LMS Professional System">
+    
+    <title>المنصة التعليمية الرائدة | تعلم بلا حدود</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root { --p-color: #2563eb; --s-color: #1e293b; --t-color: #64748b; }
+        body { font-family: 'Cairo', sans-serif; margin: 0; padding: 0; box-sizing: border-box; overflow-x: hidden; }
+        .container { width: 85%; margin: auto; }
+        section { padding: 80px 0; }
+        /* سيتم ربط ملف CSS خارجي هنا لاحقاً */
+    </style>
+</head>
+<body>
+
+    <header class="main-nav">
+        <div class="container">
+            <nav style="display: flex; justify-content: space-between; align-items: center;">
+                <div class="logo">
+                    <h1 style="color: var(--p-color); font-weight: 900;">إيدو<span style="color: var(--s-color);">فلو</span></h1>
+                </div>
+                <ul class="nav-links" style="list-style: none; display: flex; gap: 25px;">
+                    <li><a href="#home" style="text-decoration: none; color: var(--s-color); font-weight: 700;">الرئيسية</a></li>
+                    <li><a href="#about" style="text-decoration: none; color: var(--s-color);">من نحن</a></li>
+                    <li><a href="#courses" style="text-decoration: none; color: var(--s-color);">الدورات</a></li>
+                    <li><a href="#mentors" style="text-decoration: none; color: var(--s-color);">المدربون</a></li>
+                    <li><a href="#faq" style="text-decoration: none; color: var(--s-color);">الأسئلة الشائعة</a></li>
+                    <li><a href="#contact" style="text-decoration: none; color: var(--s-color);">اتصل بنا</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="/login" class="btn-secondary" style="margin-left: 15px;">دخول</a>
+                    <a href="/register" class="btn-primary" style="background: var(--p-color); color: white; padding: 10px 25px; border-radius: 5px; text-decoration: none;">اشترك الآن</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-area" id="home" style="background: #f8fafc; text-align: center;">
+        <div class="container">
+            <div class="hero-content">
+                <span style="color: var(--p-color); font-weight: bold; text-transform: uppercase;">أهلاً بك في مستقبل التعليم</span>
+                <h2 style="font-size: 3rem; color: var(--s-color); margin-top: 20px;">استثمر في عقلك واحصل على <br> أفضل الدورات التدريبية</h2>
+                <p style="color: var(--t-color); font-size: 1.2rem; max-width: 800px; margin: 25px auto;">
+                    نقدم لك منصة متكاملة تجمع بين أفضل المعلمين وأحدث المناهج التعليمية في العالم العربي، لتطوير مهاراتك والارتقاء بمستقبلك المهني.
+                </p>
+                <div class="hero-btns" style="margin-top: 40px;">
+                    <button style="padding: 15px 40px; background: var(--p-color); border: none; color: white; border-radius: 8px; font-size: 1.1rem; cursor: pointer;">ابدأ رحلتك اليوم</button>
+                    <button style="padding: 15px 40px; background: white; border: 2px solid var(--p-color); color: var(--p-color); border-radius: 8px; font-size: 1.1rem; margin-right: 15px; cursor: pointer;">تصفح المسارات</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" style="padding: 40px 0; border-bottom: 1px solid #eee;">
+        <div class="container" style="text-align: center;">
+            <h5 style="color: var(--t-color); margin-bottom: 30px;">شركاء النجاح والجهات المعتمدة لدينا</h5>
+            <div class="logos-flex" style="display: flex; justify-content: space-around; opacity: 0.6; filter: grayscale(1);">
+                <i class="fab fa-google fa-3x"></i>
+                <i class="fab fa-microsoft fa-3x"></i>
+                <i class="fab fa-aws fa-3x"></i>
+                <i class="fab fa-apple fa-3x"></i>
+                <i class="fab fa-ibm fa-3x"></i>
+                <i class="fab fa-digital-ocean fa-3x"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="about">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.2rem; color: var(--s-color);">مميزات تجعلنا الخيار الأول</h2>
+                <p style="color: var(--t-color);">نحن لا نقدم مجرد فيديوهات، بل تجربة تعليمية حقيقية</p>
+            </div>
+            <div class="grid-3" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #eff6ff; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: var(--p-color); font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>جودة 4K فائقة</h3>
+                    <p>دروس مصورة بأحدث التقنيات لضمان وصول المعلومة بكل وضوح وسلاسة بصرية.</p>
+                </div>
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #fef2f2; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: #ef4444; font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-users-chat"></i>
+                    </div>
+                    <h3>دعم مباشر 24/7</h3>
+                    <p>فريق من المعلمين والمساعدين متواجدون للرد على استفساراتك في أي وقت تشاء.</p>
+                </div>
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #f0fdf4; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: #22c55e; font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>شهادات موثقة</h3>
+                    <p>عند إتمام المسار ستحصل على شهادة تدريبية تفتح لك أبواب كبرى الشركات العالمية.</p>
+                </div>
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #fff7ed; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: #f97316; font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>تطبيق الموبايل</h3>
+                    <p>تعلم أثناء التنقل عبر تطبيقنا المخصص للأندرويد والأيفون مع خاصية التحميل لمشاهدة الأوفلاين.</p>
+                </div>
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #faf5ff; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: #a855f7; font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>وصول مدى الحياة</h3>
+                    <p>بمجرد شراء الدورة، ستبقى في حسابك للأبد مع كافة التحديثات المستقبلية مجاناً.</p>
+                </div>
+                <div class="f-box" style="padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div class="icon" style="background: #ecfeff; width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; color: #06b6d4; font-size: 1.5rem; margin-bottom: 20px;">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>مشاريع عملية</h3>
+                    <p>لن تكتفي بالمشاهدة، بل ستطبق ما تعلمته عبر مشاريع حقيقية يتم تقييمها من قبل الخبراء.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses" id="courses" style="background: #f1f5f9;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px;">
+                <div>
+                    <h2 style="font-size: 2rem; color: var(--s-color);">أهم الدورات التدريبية</h2>
+                    <p style="color: var(--t-color);">اختر من بين مئات الدورات التي تناسب طموحك</p>
+                </div>
+                <button style="color: var(--p-color); border: none; background: none; font-weight: bold; cursor: pointer;">عرض جميع الدورات <i class="fas fa-arrow-left"></i></button>
+            </div>
+            
+            <div class="course-container" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;">
+                <div class="c-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                    <div class="c-img" style="height: 200px; background: #ddd url('https://via.placeholder.com/400x200') center/cover;"></div>
+                    <div class="c-body" style="padding: 20px;">
+                        <span style="background: #dcfce7; color: #166534; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem;">برمجة</span>
+                        <h4 style="margin: 15px 0 10px 0; font-size: 1.2rem;">دورة احتراف React.js من الصفر</h4>
+                        <div class="meta" style="display: flex; justify-content: space-between; color: var(--t-color); font-size: 0.9rem;">
+                            <span><i class="far fa-clock"></i> 40 ساعة</span>
+                            <span><i class="far fa-star text-warning"></i> 4.9</span>
+                        </div>
+                        <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                        <div class="price-action" style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-weight: bold; font-size: 1.3rem; color: var(--s-color);">$199.00</span>
+                            <button style="background: var(--p-color); color: white; border: none; padding: 8px 15px; border-radius: 5px;">سجل الآن</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="c-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                    <div class="c-img" style="height: 200px; background: #ddd url('https://via.placeholder.com/400x200') center/cover;"></div>
+                    <div class="c-body" style="padding: 20px;">
+                        <span style="background: #fef9c3; color: #854d0e; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem;">تصميم</span>
+                        <h4 style="margin: 15px 0 10px 0; font-size: 1.2rem;">أساسيات تجربة المستخدم UI/UX</h4>
+                        <div class="meta" style="display: flex; justify-content: space-between; color: var(--t-color); font-size: 0.9rem;">
+                            <span><i class="far fa-clock"></i> 25 ساعة</span>
+                            <span><i class="far fa-star"></i> 4.7</span>
+                        </div>
+                        <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                        <div class="price-action" style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-weight: bold; font-size: 1.3rem;">$149.00</span>
+                            <button style="background: var(--p-color); color: white; border: none; padding: 8px 15px; border-radius: 5px;">سجل الآن</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="c-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                    <div class="c-img" style="height: 200px; background: #ddd url('https://via.placeholder.com/400x200') center/cover;"></div>
+                    <div class="c-body" style="padding: 20px;">
+                        <span style="background: #dbeafe; color: #1e40af; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem;">تسويق</span>
+                        <h4 style="margin: 15px 0 10px 0; font-size: 1.2rem;">احتراف التسويق الرقمي 2026</h4>
+                        <div class="meta" style="display: flex; justify-content: space-between; color: var(--t-color); font-size: 0.9rem;">
+                            <span><i class="far fa-clock"></i> 55 ساعة</span>
+                            <span><i class="far fa-star"></i> 4.8</span>
+                        </div>
+                        <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                        <div class="price-action" style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-weight: bold; font-size: 1.3rem;">$299.00</span>
+                            <button style="background: var(--p-color); color: white; border: none; padding: 8px 15px; border-radius: 5px;">سجل الآن</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-works" style="background: #fff;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">ابدأ رحلتك في 4 خطوات بسيطة</h2>
+            <div style="display: flex; justify-content: space-between; position: relative;">
+                <div class="step" style="text-align: center; flex: 1;">
+                    <span style="width: 50px; height: 50px; display: inline-block; background: var(--p-color); color: white; border-radius: 50%; line-height: 50px; font-weight: bold; margin-bottom: 20px;">1</span>
+                    <h4>أنشئ حسابك</h4>
+                    <p style="padding: 0 20px; color: var(--t-color);">سجل بياناتك مجاناً وانضم لمجتمعنا التعليمي</p>
+                </div>
+                <div class="step" style="text-align: center; flex: 1;">
+                    <span style="width: 50px; height: 50px; display: inline-block; background: var(--p-color); color: white; border-radius: 50%; line-height: 50px; font-weight: bold; margin-bottom: 20px;">2</span>
+                    <h4>اختر مسارك</h4>
+                    <p style="padding: 0 20px; color: var(--t-color);">تصفح مئات الكورسات واختر ما يناسب شغفك</p>
+                </div>
+                <div class="step" style="text-align: center; flex: 1;">
+                    <span style="width: 50px; height: 50px; display: inline-block; background: var(--p-color); color: white; border-radius: 50%; line-height: 50px; font-weight: bold; margin-bottom: 20px;">3</span>
+                    <h4>ابدأ التعلم</h4>
+                    <p style="padding: 0 20px; color: var(--t-color);">شاهد الدروس وطبق العمليات مع مدربك</p>
+                </div>
+                <div class="step" style="text-align: center; flex: 1;">
+                    <span style="width: 50px; height: 50px; display: inline-block; background: var(--p-color); color: white; border-radius: 50%; line-height: 50px; font-weight: bold; margin-bottom: 20px;">4</span>
+                    <h4>احصل على الشهادة</h4>
+                    <p style="padding: 0 20px; color: var(--t-color);">أثبت مهاراتك بشهادة عالمية موثقة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq" style="background: #f8fafc;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">لديك استفسار؟ إليك بعض الإجابات</h2>
+            <div style="max-width: 800px; margin: auto;">
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; border: 1px solid #e2e8f0;">
+                    <h4 style="margin: 0; color: var(--s-color); cursor: pointer;">هل يمكنني استرجاع أموالي إذا لم يعجبني الكورس؟</h4>
+                    <p style="margin-top: 15px; color: var(--t-color);">نعم، نحن نوفر ضمان استرداد أموال لمدة 14 يوم من تاريخ الشراء، بشرط عدم تجاوز نسبة مشاهدة 20%.</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; border: 1px solid #e2e8f0;">
+                    <h4 style="margin: 0; color: var(--s-color); cursor: pointer;">هل الدورات مباشرة أم مسجلة؟</h4>
+                    <p style="margin-top: 15px; color: var(--t-color);">معظم دوراتنا مسجلة بجودة عالية لضمان قدرتك على التعلم في أي وقت، مع جلسات بث مباشر دورية للرد على الأسئلة.</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; border: 1px solid #e2e8f0;">
+                    <h4 style="margin: 0; color: var(--s-color); cursor: pointer;">هل يمكنني تحميل الفيديوهات لمشاهدتها دون إنترنت؟</h4>
+                    <p style="margin-top: 15px; color: var(--t-color);">نعم، عبر تطبيقنا الرسمي يمكنك تحميل الدروس ومشاهدتها في أي مكان دون الحاجة للاتصال بالشبكة.</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; border: 1px solid #e2e8f0;">
+                    <h4 style="margin: 0; color: var(--s-color); cursor: pointer;">كيف يمكنني الحصول على الشهادة بعد الانتهاء؟</h4>
+                    <p style="margin-top: 15px; color: var(--t-color);">بمجرد وصول نسبة المشاهدة إلى 100% واجتياز الاختبار النهائي، ستظهر لك أيقونة "تحميل الشهادة" فوراً في لوحة التحكم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: 50px;">ماذا يقول طلابنا عنا</h2>
+            <div style="display: flex; gap: 20px;">
+                <div style="flex: 1; padding: 30px; border: 1px solid #eee; border-radius: 20px;">
+                    <img src="https://ui-avatars.com/api/?name=Mohamed+Ali" style="border-radius: 50%; width: 80px; margin-bottom: 20px;">
+                    <p style="font-style: italic; color: var(--t-color);">"أفضل استثمار قمت به هذا العام. المادة العلمية دسمة جداً والتطبيق العملي هو ما جعلني أتقن البرمجة."</p>
+                    <h5 style="margin-top: 15px; color: var(--s-color);">محمد علي - مطور واجهات</h5>
+                </div>
+                <div style="flex: 1; padding: 30px; border: 1px solid #eee; border-radius: 20px;">
+                    <img src="https://ui-avatars.com/api/?name=Sara+Ahmed" style="border-radius: 50%; width: 80px; margin-bottom: 20px;">
+                    <p style="font-style: italic; color: var(--t-color);">"كنت أبحث عن دورة UI/UX تفهم السوق العربي، ووجدت ضالتي هنا. الشهادة ساعدتني كثيراً في الحصول على وظيفتي الأولى."</p>
+                    <h5 style="margin-top: 15px; color: var(--s-color);">سارة أحمد - مصممة جرافيك</h5>
+                </div>
+                <div style="flex: 1; padding: 30px; border: 1px solid #eee; border-radius: 20px;">
+                    <img src="https://ui-avatars.com/api/?name=Khalid+Nasser" style="border-radius: 50%; width: 80px; margin-bottom: 20px;">
+                    <p style="font-style: italic; color: var(--t-color);">"الدعم الفني رائع جداً، كنت أواجه مشكلة في الكود وتم الرد علي في أقل من ساعة. شكراً جزيلاً لكم."</p>
+                    <h5 style="margin-top: 15px; color: var(--s-color);">خالد ناصر - رائد أعمال</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" style="background: var(--s-color); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">جاهز لبدء مغامرتك التعليمية؟</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 40px;">انضم لآلاف الطلاب الآن واحصل على خصم 50% على أول دورة تشترك بها</p>
+            <form style="max-width: 500px; margin: auto; display: flex; gap: 10px;">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" style="flex: 1; padding: 15px; border-radius: 8px; border: none; outline: none;">
+                <button style="background: var(--p-color); color: white; padding: 15px 30px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold;">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="background: #0f172a; color: #94a3b8; padding: 60px 0 20px 0;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-bottom: 40px;">
+                <div>
+                    <h3 style="color: white; margin-bottom: 20px;">إيدوفلو</h3>
+                    <p>منصة رائدة تهدف إلى تمكين الشباب العربي برمجياً وتقنياً لمواكبة سوق العمل العالمي.</p>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">روابط هامة</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">عن المنصة</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">تواصل معنا</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">سياسة الخصوصية</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">شروط الخدمة</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">الفئات</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">تطوير الويب</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">علم البيانات</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">التسويق الرقمي</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" style="color: inherit; text-decoration: none;">اللغات الأجنبية</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white; margin-bottom: 20px;">تابعنا</h4>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr style="border: 0; border-top: 1px solid #1e293b; margin-bottom: 20px;">
+            <div style="text-align: center; font-size: 0.9rem;">
+                <p>جميع الحقوق محفوظة &copy; 2026 - إيدوفلو التعليمية</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        console.log("EduFlow Landing Page Loaded Successfully.");
+        // يمكن إضافة وظائف التحريك والسكروول هنا لاحقاً
+    </script>
+</body>
+</html>

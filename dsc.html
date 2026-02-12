@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>عرض الدرس | دورة تطوير المواقع الشاملة</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* [الجزء 2: التنسيقات البصرية - CSS المتكامل] */
+        :root {
+            --dark-bg: #0f172a;
+            --sidebar-bg: #1e293b;
+            --accent-blue: #3b82f6;
+            --text-light: #f8fafc;
+            --text-dim: #94a3b8;
+            --success: #22c55e;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            margin: 0;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* حاوية الفيديو الرئيسية */
+        .video-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+
+        /* قائمة الدروس الجانبية */
+        .lesson-sidebar {
+            width: 380px;
+            background-color: var(--sidebar-bg);
+            border-right: 1px solid #334155;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .lesson-item {
+            padding: 15px 20px;
+            border-bottom: 1px solid #334155;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .lesson-item.active {
+            background-color: #334155;
+            border-right: 4px solid var(--accent-blue);
+        }
+
+        .video-player-box {
+            width: 100%;
+            background: #000;
+            aspect-ratio: 16 / 9;
+            position: relative;
+        }
+
+        .content-details {
+            padding: 30px;
+        }
+
+        /* الأزرار التفاعلية */
+        .btn-action {
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="lesson-sidebar">
+        <div style="padding: 25px; border-bottom: 1px solid #334155;">
+            <h3 style="margin: 0; font-size: 1.2rem;">محتوى الدورة</h3>
+            <div style="margin-top: 10px; font-size: 0.85rem; color: var(--text-dim);">
+                <span>التقدم الإجمالي: 45%</span>
+                <div style="width: 100%; height: 6px; background: #475569; border-radius: 3px; margin-top: 5px;">
+                    <div style="width: 45%; height: 100%; background: var(--success); border-radius: 3px;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div style="overflow-y: auto; flex: 1;">
+            <div style="padding: 15px 20px; background: #1e293b; font-weight: bold; color: var(--accent-blue); font-size: 0.9rem;">
+                الوحدة الأولى: الأساسيات
+            </div>
+            
+            <div class="lesson-item active">
+                <i class="fas fa-play-circle" style="color: var(--success);"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">1. مقدمة عن الدورة</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">05:30 دقيقة</span>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <i class="fas fa-play-circle"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">2. تجهيز بيئة العمل</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">12:45 دقيقة</span>
+                </div>
+                <i class="fas fa-lock" style="font-size: 0.8rem; opacity: 0.5;"></i>
+            </div>
+
+            <div class="lesson-item">
+                <i class="fas fa-file-alt"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">3. ملفات المشروع البرمجي</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">مقال تقني</span>
+                </div>
+            </div>
+
+            <div style="padding: 15px 20px; background: #1e293b; font-weight: bold; color: var(--accent-blue); font-size: 0.9rem;">
+                الوحدة الثانية: التطبيق العملي
+            </div>
+
+            <div class="lesson-item">
+                <i class="fas fa-play-circle"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">4. بناء أول صفحة HTML</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">18:20 دقيقة</span>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <i class="fas fa-question-circle"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">5. اختبار الوحدة الأولى</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">10 أسئلة</span>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <i class="fas fa-play-circle"></i>
+                <div style="flex: 1;">
+                    <p style="margin: 0; font-size: 0.95rem;">6. أساسيات CSS3</p>
+                    <span style="font-size: 0.75rem; color: var(--text-dim);">22:10 دقيقة</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="video-container">
+        <div class="video-player-box">
+            <video width="100%" height="100%" controls poster="thumb.jpg">
+                <source src="lesson-video.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+        </div>
+
+        <div class="content-details">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px;">
+                <div>
+                    <h1 style="margin: 0; font-size: 1.8rem;">1. مقدمة عن الدورة وأهداف المسار التعليمي</h1>
+                    <p style="color: var(--text-dim); margin: 10px 0;">تم النشر في 12 فبراير 2026 • بواسطة م. أحمد علي</p>
+                </div>
+                <div style="display: flex; gap: 15px;">
+                    <button class="btn-action" style="background: #334155; color: white;">
+                        <i class="fas fa-download"></i> المرفقات
+                    </button>
+                    <button class="btn-action" style="background: var(--success); color: white;">
+                        تم الإكمال <i class="fas fa-check-double"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div style="border-bottom: 1px solid #334155; display: flex; gap: 30px; margin-bottom: 30px;">
+                <div style="padding: 15px 0; border-bottom: 2px solid var(--accent-blue); cursor: pointer;">الوصف</div>
+                <div style="padding: 15px 0; color: var(--text-dim); cursor: pointer;">المناقشات (24)</div>
+                <div style="padding: 15px 0; color: var(--text-dim); cursor: pointer;">ملاحظاتي</div>
+                <div style="padding: 15px 0; color: var(--text-dim); cursor: pointer;">التقييمات</div>
+            </div>
+
+            <div style="line-height: 1.8; color: #cbd5e1; max-width: 900px;">
+                <h3>ماذا ستتعلم في هذا الدرس؟</h3>
+                <p>في هذا الدرس الافتتاحي، سنتعرف على خارطة الطريق الكاملة لتعلم تطوير المواقع. سنناقش التقنيات التي سنغطيها مثل HTML5, CSS3, JavaScript وصولاً إلى الأطر المتقدمة مثل React و Node.js.</p>
+                
+                <ul style="margin-top: 20px;">
+                    <li>فهم كيفية عمل الويب والمتصفحات.</li>
+                    <li>تثبيت الأدوات اللازمة مثل VS Code و Node.js.</li>
+                    <li>إعداد أول مشروع برمجي لك.</li>
+                    <li>التعرف على مجتمع الدعم الفني الخاص بالطلاب.</li>
+                </ul>
+
+                <div style="background: #1e293b; padding: 20px; border-radius: 12px; margin-top: 30px; border-right: 4px solid var(--accent-blue);">
+                    <h4 style="margin: 0 0 10px 0; color: var(--accent-blue);">ملاحظة هامة:</h4>
+                    <p style="margin: 0; font-size: 0.9rem;">يرجى تحميل ملف الـ PDF المرفق في هذا الدرس لأنه يحتوي على الروابط التي سنستخدمها في الدروس القادمة.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px;">
+                <h3>المناقشات والاستفسارات</h3>
+                <div style="display: flex; gap: 15px; margin-top: 25px;">
+                    <img src="https://ui-avatars.com/api/?name=User" style="width: 45px; height: 45px; border-radius: 50%;">
+                    <div style="flex: 1;">
+                        <textarea placeholder="اكتب سؤالك هنا للمدرب أو زملائك..." style="width: 100%; background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 15px; color: white; outline: none; min-height: 100px; font-family: inherit;"></textarea>
+                        <button style="margin-top: 10px; background: var(--accent-blue); color: white; border: none; padding: 10px 25px; border-radius: 6px; cursor: pointer; font-weight: bold;">إرسال التعليق</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        console.log("Lesson Player Ready...");
+        // منطق لتغيير الدرس أو حفظ التقدم
+    </script>
+</body>
+</html>
